@@ -1,0 +1,522 @@
+[
+  {
+    "id": "START_001",
+    "category": "Race Start",
+    "title": "Lights Out and Away We Go!",
+    "description": "The formation lap is complete. You are starting P8 on Medium tyres. The cars ahead are on Softs. As the lights go out, the pack bunches up into Turn 1.",
+    "driver_radio": "Clutch bite point feels good. Ready.",
+    "weight": 100,
+    "conditions": { "max_lap": 0 },
+    "options": [
+      {
+        "text": "Send it down the inside! (Aggressive)",
+        "deltas": { "position": -2, "tyre": -8, "reliability": -5, "fuel": -2, "weather_conf": 0, "driver_conf": 10, "score": 5, "lap": 3 },
+        "commentary": "An aggressive, lunging start moves us up the grid, but takes early life out of the tyres."
+      },
+      {
+        "text": "Hold position and avoid early carnage (Balanced)",
+        "deltas": { "position": 0, "tyre": -2, "reliability": 0, "fuel": -1, "weather_conf": 0, "driver_conf": 5, "score": 10, "lap": 3 },
+        "commentary": "A safe, measured start. We kept our nose clean."
+      },
+      {
+        "text": "Lift and coast early to save fuel (Conservative)",
+        "deltas": { "position": 1, "tyre": -1, "reliability": 5, "fuel": 3, "weather_conf": 0, "driver_conf": -5, "score": 8, "lap": 3 },
+        "commentary": "Dropped a position early to prioritize the long game and fuel saving."
+      }
+    ]
+  },
+  {
+    "id": "START_002",
+    "category": "Race Start",
+    "title": "Turn 1 Chaos",
+    "description": "The cars ahead tangle at Turn 1! There is carbon fibre on the track and a car spinning across your path.",
+    "driver_radio": "Yellow flags! Yellow flags! I need a route through!",
+    "weight": 80,
+    "conditions": { "max_lap": 2 },
+    "options": [
+      {
+        "text": "Take the escape road (Safe but lose time)",
+        "deltas": { "position": 2, "tyre": 0, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": -5, "score": 15, "lap": 2 },
+        "commentary": "You took the escape road. Lost positions, but the car is completely undamaged."
+      },
+      {
+        "text": "Thread the needle through the debris!",
+        "deltas": { "position": -3, "tyre": -15, "reliability": -10, "fuel": 0, "weather_conf": 0, "driver_conf": 15, "score": 10, "lap": 2 },
+        "commentary": "Incredible reflexes from the driver! Gained places, but we picked up floor damage and tyre cuts."
+      },
+      {
+        "text": "Slam on the brakes to avoid the crash.",
+        "deltas": { "position": 1, "tyre": -20, "reliability": -5, "fuel": 0, "weather_conf": 0, "driver_conf": -10, "score": 0, "lap": 2 },
+        "commentary": "Massive flat spots on the front tyres from locking up. We survived, but the vibration is terrible."
+      }
+    ]
+  },
+  {
+    "id": "FUEL_001",
+    "category": "Fuel Management",
+    "title": "Fuel Target Missed",
+    "description": "Telemetry shows we are burning fuel faster than anticipated due to a headwind on the main straight. We are in the negative.",
+    "driver_radio": "Dash is showing minus 1.5 kilos on fuel target. Advise.",
+    "weight": 70,
+    "conditions": { "min_lap": 10, "max_fuel": 60 },
+    "options": [
+      {
+        "text": "Aggressive Lift and Coast (50m early)",
+        "deltas": { "position": 1, "tyre": 5, "reliability": 5, "fuel": 15, "weather_conf": 0, "driver_conf": -5, "score": 20, "lap": 4 },
+        "commentary": "Massive lift and coast. We are bleeding lap time, but the fuel target is recovering."
+      },
+      {
+        "text": "Short-shift through tight corners",
+        "deltas": { "position": 0, "tyre": 8, "reliability": 0, "fuel": 8, "weather_conf": 0, "driver_conf": 0, "score": 15, "lap": 4 },
+        "commentary": "Short-shifting is saving fuel and rear tyres, maintaining decent pace."
+      },
+      {
+        "text": "Ignore for now, bank on a Safety Car",
+        "deltas": { "position": -1, "tyre": -5, "reliability": -5, "fuel": -10, "weather_conf": 0, "driver_conf": 5, "score": -15, "lap": 3 },
+        "commentary": "Gambling on a Safety Car. If it doesn't come, we will run dry before the finish line."
+      }
+    ]
+  },
+  {
+    "id": "FUEL_002",
+    "category": "Fuel Management",
+    "title": "Heavy Car Advantage",
+    "description": "We over-fueled the car at the start. You have a massive fuel surplus compared to your rivals, who are starting to manage.",
+    "driver_radio": "Pace feels slow, but I have plenty of fuel left. Can I push?",
+    "weight": 50,
+    "conditions": { "min_lap": 25, "min_fuel": 60 },
+    "options": [
+      {
+        "text": "Engine Mode 1: Maximum Attack!",
+        "deltas": { "position": -2, "tyre": -15, "reliability": -10, "fuel": -25, "weather_conf": 0, "driver_conf": 15, "score": 20, "lap": 4 },
+        "commentary": "Turning the engine up! We are using our fuel advantage to blitz past the lifting rivals."
+      },
+      {
+        "text": "Maintain pace, save fuel for a late safety car sprint.",
+        "deltas": { "position": 0, "tyre": -5, "reliability": 0, "fuel": -5, "weather_conf": 0, "driver_conf": -5, "score": 10, "lap": 4 },
+        "commentary": "Keeping the powder dry. The extra weight is slowing us down slightly."
+      },
+      {
+        "text": "Dump fuel by enriching the mix (Cool engine)",
+        "deltas": { "position": 0, "tyre": 0, "reliability": 15, "fuel": -15, "weather_conf": 0, "driver_conf": 0, "score": 15, "lap": 4 },
+        "commentary": "Running a rich mix to burn off weight and drastically cool the internal components."
+      }
+    ]
+  },
+  {
+    "id": "TYRE_002",
+    "category": "Tyre Management",
+    "title": "Front Left Graining",
+    "description": "Track temperatures have dropped, and the driver has pushed too hard on the out-lap. The front left tyre is suffering from severe graining.",
+    "driver_radio": "Massive understeer. I can't get the car turned in at Turn 10.",
+    "weight": 80,
+    "conditions": { "min_lap": 8, "max_tyre": 60 },
+    "options": [
+      {
+        "text": "Change brake bias rearwards to protect front.",
+        "deltas": { "position": 0, "tyre": 10, "reliability": -5, "fuel": 0, "weather_conf": 0, "driver_conf": 5, "score": 20, "lap": 4 },
+        "commentary": "Moved brake bias rearward. The graining is clearing up as the front tyre cools."
+      },
+      {
+        "text": "Push through the graining phase.",
+        "deltas": { "position": 1, "tyre": -15, "reliability": 0, "fuel": -5, "weather_conf": 0, "driver_conf": -10, "score": 5, "lap": 4 },
+        "commentary": "Attempted to push through it. We lost time, but the tyre surface is slowly cleaning up."
+      },
+      {
+        "text": "Box for a new set of Hards. (Early Strategy change)",
+        "deltas": { "position": 5, "tyre": 100, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 10, "score": -5, "lap": 2 },
+        "commentary": "Forced into an early stop. The strategy is compromised, we will have a very long final stint."
+      }
+    ]
+  },
+  {
+    "id": "STRAT_001",
+    "category": "Undercut",
+    "title": "The DRS Train",
+    "description": "You are stuck in P6, right in the middle of a 4-car DRS train. You have a pace advantage but cannot overtake on track.",
+    "driver_radio": "I'm stuck here. As long as the guy ahead has DRS, I can't pass. Do something.",
+    "weight": 90,
+    "conditions": { "min_lap": 15 },
+    "options": [
+      {
+        "text": "Box now for the Undercut! (Clean air strategy)",
+        "deltas": { "position": 1, "tyre": 100, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 10, "score": 25, "lap": 3 },
+        "commentary": "Diving into the pits! We need a mega out-lap in clean air to jump the train."
+      },
+      {
+        "text": "Drop back 2 seconds to cool tyres, wait for them to pit.",
+        "deltas": { "position": 0, "tyre": 15, "reliability": 10, "fuel": 5, "weather_conf": 0, "driver_conf": -5, "score": 15, "lap": 4 },
+        "commentary": "Dropped back out of dirty air. Tyres and engine are recovering perfectly for an overcut."
+      },
+      {
+        "text": "Dump all ERS deployment on the main straight!",
+        "deltas": { "position": -1, "tyre": -10, "reliability": -10, "fuel": -5, "weather_conf": 0, "driver_conf": 15, "score": 5, "lap": 3 },
+        "commentary": "Massive battery dump! We forced an overtake, but the battery is flat and tyres are scorched."
+      }
+    ]
+  },
+  {
+    "id": "STRAT_002",
+    "category": "Overcut",
+    "title": "Rival Boxes into Traffic",
+    "description": "The car ahead just pitted but has rejoined behind a slower backmarker. They are stuck in traffic.",
+    "driver_radio": "He pitted! What's the gap? What are we doing?",
+    "weight": 70,
+    "conditions": { "min_lap": 20 },
+    "options": [
+      {
+        "text": "Hammer time! Push 110% to overcut them.",
+        "deltas": { "position": -1, "tyre": -20, "reliability": -5, "fuel": -10, "weather_conf": 0, "driver_conf": 15, "score": 25, "lap": 3 },
+        "commentary": "Hammer time! Using their traffic delay to pull a gap and secure the overcut."
+      },
+      {
+        "text": "Box immediately to cover off the undercut risk.",
+        "deltas": { "position": 0, "tyre": 100, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 5, "score": 10, "lap": 3 },
+        "commentary": "Played it safe and pitted. We emerged side-by-side out of the pit lane!"
+      },
+      {
+        "text": "Extend the stint by 10 laps. Switch to Plan C.",
+        "deltas": { "position": 2, "tyre": -15, "reliability": 0, "fuel": 5, "weather_conf": 0, "driver_conf": -10, "score": 15, "lap": 5 },
+        "commentary": "Switched to a one-stop. We lose position now but will have a massive tyre delta at the end."
+      }
+    ]
+  },
+  {
+    "id": "REL_002",
+    "category": "Reliability",
+    "title": "Brake Temperatures Critical",
+    "description": "Following another car closely for 10 laps has cooked the front brakes. The telemetry shows caliper temperatures exceeding 1000°C.",
+    "driver_radio": "Pedal is getting long! I have no bite into the heavy braking zones.",
+    "weight": 60,
+    "conditions": { "max_reliability": 70, "min_lap": 15 },
+    "options": [
+      {
+        "text": "Pull out of the slipstream to cool brakes.",
+        "deltas": { "position": 0, "tyre": 0, "reliability": 30, "fuel": -2, "weather_conf": 0, "driver_conf": 5, "score": 20, "lap": 4 },
+        "commentary": "Sacrificed aerodynamic tow to get cool air into the brake ducts. Temps are stabilizing."
+      },
+      {
+        "text": "Shift brake bias significantly rearwards.",
+        "deltas": { "position": 0, "tyre": -15, "reliability": 15, "fuel": 0, "weather_conf": 0, "driver_conf": -5, "score": 15, "lap": 4 },
+        "commentary": "Moved bias rearward. Brakes are cooling, but the rear tyres are getting punished under braking."
+      },
+      {
+        "text": "Tell him to brake 10 meters later and attack!",
+        "deltas": { "position": -1, "tyre": -10, "reliability": -40, "fuel": -5, "weather_conf": 0, "driver_conf": 10, "score": -20, "lap": 2 },
+        "commentary": "Reckless call. The overtake worked, but the brakes are virtually glazed over. Near terminal."
+      }
+    ]
+  },
+  {
+    "id": "REL_003",
+    "category": "Reliability",
+    "title": "Gearbox Sync Issue",
+    "description": "Sensors indicate the gearbox is grinding on downshifts into 3rd gear. We are losing hydraulic pressure.",
+    "driver_radio": "I'm getting false neutrals! It won't downshift properly.",
+    "weight": 40,
+    "conditions": { "max_reliability": 60 },
+    "options": [
+      {
+        "text": "Tell driver to avoid 3rd gear (Short shift 4th).",
+        "deltas": { "position": 1, "tyre": 5, "reliability": 20, "fuel": 5, "weather_conf": 0, "driver_conf": -10, "score": 25, "lap": 5 },
+        "commentary": "Driver is lugging the engine in 4th gear to save the gearbox. Brilliant crisis management."
+      },
+      {
+        "text": "Perform a system reset on the steering wheel.",
+        "deltas": { "position": 2, "tyre": 0, "reliability": 10, "fuel": 0, "weather_conf": 0, "driver_conf": -5, "score": 10, "lap": 3 },
+        "commentary": "System reset cost us time on the straight, but pressure is marginally better."
+      },
+      {
+        "text": "Keep driving normally, it might clear up.",
+        "deltas": { "position": 0, "tyre": -5, "reliability": -35, "fuel": 0, "weather_conf": 0, "driver_conf": 5, "score": -30, "lap": 3 },
+        "commentary": "Ignored the gearbox sync. A gear tooth just sheared off. Catastrophic wear."
+      }
+    ]
+  },
+  {
+    "id": "WEA_002",
+    "category": "Weather",
+    "title": "Spit of Rain",
+    "description": "A few drops of rain are falling in Sector 2. The weather radar is a complete 50/50 split on whether it will develop into a storm or pass by.",
+    "driver_radio": "Visor is getting wet. Sector 2 feels a bit greasy.",
+    "weight": 70,
+    "conditions": { "min_lap": 10, "max_weather_conf": 60 },
+    "options": [
+      {
+        "text": "Box for Intermediate Tyres! (Gamble)",
+        "deltas": { "position": 5, "tyre": 100, "reliability": 0, "fuel": 0, "weather_conf": 30, "driver_conf": -10, "score": -15, "lap": 3 },
+        "commentary": "We gambled on Inters, but the track dried up immediately. We burnt up the wet tyres and look foolish."
+      },
+      {
+        "text": "Stay out on Slicks, brave it out.",
+        "deltas": { "position": -2, "tyre": -5, "reliability": -5, "fuel": 0, "weather_conf": 20, "driver_conf": 15, "score": 25, "lap": 4 },
+        "commentary": "Brave call! The driver tip-toed through the wet patches on slicks. The rain stopped, and we gained massive time on those who pitted."
+      },
+      {
+        "text": "Ask driver for constant grip updates.",
+        "deltas": { "position": 0, "tyre": -2, "reliability": 0, "fuel": 0, "weather_conf": 15, "driver_conf": 5, "score": 10, "lap": 3 },
+        "commentary": "Relied on the driver's feeling. Kept the car on track safely while assessing."
+      }
+    ]
+  },
+  {
+    "id": "WEA_003",
+    "category": "Weather",
+    "title": "Track Drying Fast",
+    "description": "You are on Intermediate tyres. The rain has stopped and a clear dry line is forming. The tyres are starting to overheat.",
+    "driver_radio": "Inters are melting in Sector 1. Track is ready for slicks.",
+    "weight": 60,
+    "conditions": { "min_lap": 25, "min_weather_conf": 50 },
+    "options": [
+      {
+        "text": "Box for Soft slicks to set fastest lap.",
+        "deltas": { "position": -1, "tyre": 100, "reliability": 0, "fuel": -2, "weather_conf": 0, "driver_conf": 10, "score": 20, "lap": 3 },
+        "commentary": "Perfect crossover point hit! Car is flying on slicks."
+      },
+      {
+        "text": "Find wet patches on straights to cool the Inters.",
+        "deltas": { "position": 1, "tyre": 15, "reliability": 5, "fuel": 2, "weather_conf": 0, "driver_conf": -5, "score": 15, "lap": 4 },
+        "commentary": "Cooling the inters by driving offline. Costing pace, but keeps the tyres alive until the next pit window."
+      },
+      {
+        "text": "Stay on line and push the Inters to the end.",
+        "deltas": { "position": 2, "tyre": -40, "reliability": -10, "fuel": -5, "weather_conf": 0, "driver_conf": -15, "score": -20, "lap": 3 },
+        "commentary": "The Inters completely degraded to the canvas. Horrendous pace and dangerous lack of grip."
+      }
+    ]
+  },
+  {
+    "id": "SC_002",
+    "category": "Virtual Safety Car",
+    "title": "VSC Deployed",
+    "description": "A car has stopped on the grass in Sector 3. Race Control deploys the Virtual Safety Car. Everyone must drive to a delta time.",
+    "driver_radio": "VSC, VSC. Understood. Should we box?",
+    "weight": 70,
+    "conditions": { "min_lap": 15 },
+    "options": [
+      {
+        "text": "Box for Hards (Cheap Pit Stop)",
+        "deltas": { "position": 1, "tyre": 100, "reliability": 0, "fuel": 5, "weather_conf": 0, "driver_conf": 5, "score": 25, "lap": 3 },
+        "commentary": "Perfect timing! Pitted under VSC, saving around 10 seconds compared to a green-flag stop."
+      },
+      {
+        "text": "Stay out, our tyres are fine.",
+        "deltas": { "position": -1, "tyre": 0, "reliability": 5, "fuel": 5, "weather_conf": 0, "driver_conf": 0, "score": 10, "lap": 3 },
+        "commentary": "Maintained track position under VSC. Saved some fuel and tyre life while driving to the delta."
+      },
+      {
+        "text": "Tell driver to ride the delta aggressively.",
+        "deltas": { "position": 0, "tyre": -5, "reliability": -5, "fuel": 0, "weather_conf": 0, "driver_conf": -10, "score": -5, "lap": 3 },
+        "commentary": "Driver misjudged the delta and got a 5-second time penalty from Race Control!"
+      }
+    ]
+  },
+  {
+    "id": "SC_003",
+    "category": "Safety Car",
+    "title": "Lapped Cars May Now Overtake",
+    "description": "You are under a Safety Car. Race Control has just given the message that lapped cars can overtake. The restart is imminent.",
+    "driver_radio": "Are we restarting this lap? Tyres are freezing cold.",
+    "weight": 60,
+    "conditions": { "min_lap": 30 },
+    "options": [
+      {
+        "text": "Aggressive weaving and heavy braking to build temp.",
+        "deltas": { "position": 0, "tyre": -10, "reliability": -5, "fuel": -2, "weather_conf": 0, "driver_conf": 15, "score": 15, "lap": 2 },
+        "commentary": "Worked the tyres extremely hard. We are ready for the restart, but lost some rubber."
+      },
+      {
+        "text": "Burnout out of the final corner to heat the rears.",
+        "deltas": { "position": 0, "tyre": -15, "reliability": -10, "fuel": -5, "weather_conf": 0, "driver_conf": 5, "score": 5, "lap": 2 },
+        "commentary": "Huge wheelspin! Rears are hot, but the engine temperatures spiked wildly."
+      },
+      {
+        "text": "Save fuel, take the restart as it comes.",
+        "deltas": { "position": 2, "tyre": 0, "reliability": 5, "fuel": 5, "weather_conf": 0, "driver_conf": -15, "score": 0, "lap": 2 },
+        "commentary": "Caught napping at the restart! Cold tyres meant zero traction, lost two places immediately."
+      }
+    ]
+  },
+  {
+    "id": "TEAM_001",
+    "category": "Team Orders",
+    "title": "Faster Teammate Behind",
+    "description": "Your teammate is behind you on fresher tyres. They are battling for the Championship, while you are out of contention.",
+    "driver_radio": "Why is he attacking me? Tell him to back off.",
+    "weight": 50,
+    "conditions": { "min_lap": 20 },
+    "options": [
+      {
+        "text": "Issue Team Orders: 'Let him pass for the Championship.'",
+        "deltas": { "position": 1, "tyre": 5, "reliability": 5, "fuel": 2, "weather_conf": 0, "driver_conf": -20, "score": 20, "lap": 3 },
+        "commentary": "You swapped the cars. The team boss is happy, but your driver is absolutely furious."
+      },
+      {
+        "text": "Tell them they are free to race, but keep it clean.",
+        "deltas": { "position": 0, "tyre": -15, "reliability": -5, "fuel": -5, "weather_conf": 0, "driver_conf": 10, "score": -10, "lap": 4 },
+        "commentary": "A massive inter-team battle! Entertaining, but ruined both cars' tyres."
+      },
+      {
+        "text": "Use your driver as a roadblock to back up rivals.",
+        "deltas": { "position": 0, "tyre": -10, "reliability": -5, "fuel": 0, "weather_conf": 0, "driver_conf": 5, "score": 15, "lap": 4 },
+        "commentary": "You ordered a 'Trulli Train' defense. Protected the teammate, true team play."
+      }
+    ]
+  },
+  {
+    "id": "END_001",
+    "category": "Final Sprint",
+    "title": "Two Laps to Go: Puncture Risk",
+    "description": "You are leading the race, but the front-left tyre is showing exposed canvas. The vibrations are shaking the driver's helmet.",
+    "driver_radio": "Vibrations are terminal! I can't see the braking boards!",
+    "weight": 90,
+    "conditions": { "min_lap": 48 },
+    "options": [
+      {
+        "text": "Box for softs, settle for 2nd place.",
+        "deltas": { "position": 1, "tyre": 100, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 0, "score": 25, "lap": 2 },
+        "commentary": "Heartbreak, but a logical call. Pitted to ensure we finished the race safely in P2."
+      },
+      {
+        "text": "Stay out! Avoid all kerbs and lift early.",
+        "deltas": { "position": 0, "tyre": -20, "reliability": 5, "fuel": 5, "weather_conf": 0, "driver_conf": 5, "score": 20, "lap": 2 },
+        "commentary": "Nail-biting tension! The driver tiptoed around the lap, managing the carcass perfectly to cross the line."
+      },
+      {
+        "text": "Ignore it. Keep pushing to maintain the gap!",
+        "deltas": { "position": 10, "tyre": -50, "reliability": -50, "fuel": 0, "weather_conf": 0, "driver_conf": -30, "score": -50, "lap": 2 },
+        "commentary": "DISASTER! The tyre completely delaminated on the final lap, destroying the front wing. Limped home in the lower midfield."
+      }
+    ]
+  },
+  {
+    "id": "TRAFFIC_001",
+    "category": "Defending",
+    "title": "Blue Flags Ignored",
+    "description": "You are fighting for position but have caught a backmarker who is completely ignoring the blue flags.",
+    "driver_radio": "BLUE FLAGS! What is this guy doing?! He's ruining my race!",
+    "weight": 60,
+    "conditions": { "min_lap": 20 },
+    "options": [
+      {
+        "text": "Get on the radio to Race Director Michael Masi.",
+        "deltas": { "position": 0, "tyre": -2, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 5, "score": 10, "lap": 3 },
+        "commentary": "Complained to race control. The backmarker eventually got a penalty and moved over."
+      },
+      {
+        "text": "Divebomb the backmarker to force your way past.",
+        "deltas": { "position": 0, "tyre": -10, "reliability": -15, "fuel": -2, "weather_conf": 0, "driver_conf": 10, "score": -5, "lap": 2 },
+        "commentary": "Forced the issue! Got past, but took slight endplate damage brushing their sidepod."
+      },
+      {
+        "text": "Back off, save ERS, and pass them on the straight.",
+        "deltas": { "position": 1, "tyre": 5, "reliability": 5, "fuel": 2, "weather_conf": 0, "driver_conf": -5, "score": 15, "lap": 3 },
+        "commentary": "Lost a second of race time, but passed cleanly on the straight with saved battery."
+      }
+    ]
+  },
+  {
+    "id": "REL_004",
+    "category": "Reliability",
+    "title": "ERS Deployment Failure",
+    "description": "The MGU-K has stopped deploying electrical energy. You are down 160 horsepower on the straights.",
+    "driver_radio": "No power out of the corners! The battery is full but not draining.",
+    "weight": 50,
+    "conditions": { "max_reliability": 80, "min_lap": 10 },
+    "options": [
+      {
+        "text": "Perform a Fail-Sensor reset routine.",
+        "deltas": { "position": 2, "tyre": 0, "reliability": 25, "fuel": -5, "weather_conf": 0, "driver_conf": 5, "score": 20, "lap": 4 },
+        "commentary": "Driver navigated complex steering wheel menus while driving 300km/h. ERS is back online!"
+      },
+      {
+        "text": "Switch to pure Internal Combustion mode (Save battery).",
+        "deltas": { "position": 3, "tyre": -5, "reliability": 10, "fuel": -10, "weather_conf": 0, "driver_conf": -10, "score": 5, "lap": 4 },
+        "commentary": "Switched off the hybrid deployment. Hemorrhaging lap time to the cars behind."
+      },
+      {
+        "text": "Push the internal combustion engine harder to compensate.",
+        "deltas": { "position": 1, "tyre": -10, "reliability": -30, "fuel": -15, "weather_conf": 0, "driver_conf": 5, "score": -15, "lap": 3 },
+        "commentary": "Over-revved the V6 to compensate for lack of hybrid power. Engine temps are skyrocketing."
+      }
+    ]
+  },
+  {
+    "id": "STRAT_003",
+    "category": "Strategy",
+    "title": "Plan B, Plan B",
+    "description": "The tyre wear is much lower than expected. The predicted 2-stop strategy might be beaten by a 1-stop if we manage the hards.",
+    "driver_radio": "Tyres feel immortal today. Barely any degradation.",
+    "weight": 80,
+    "conditions": { "min_lap": 20, "min_tyre": 70 },
+    "options": [
+      {
+        "text": "Switch to Plan B (1-Stop). Extend this stint.",
+        "deltas": { "position": -2, "tyre": -10, "reliability": 0, "fuel": 5, "weather_conf": 0, "driver_conf": 10, "score": 25, "lap": 6 },
+        "commentary": "Committed to the 1-stop. We are jumping cars in the pits as they make their second stops."
+      },
+      {
+        "text": "Stick to the 2-stop, push for maximum pace now.",
+        "deltas": { "position": 1, "tyre": -25, "reliability": -10, "fuel": -10, "weather_conf": 0, "driver_conf": 5, "score": 10, "lap": 4 },
+        "commentary": "Burned through the rubber to maximize sprint pace, locking us into the 2-stop."
+      },
+      {
+        "text": "Wait and see what the car behind does.",
+        "deltas": { "position": 0, "tyre": -5, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": -5, "score": 5, "lap": 4 },
+        "commentary": "Indecision on the pit wall. We compromised both strategies by waiting too long."
+      }
+    ]
+  },
+  {
+    "id": "WEA_004",
+    "category": "Weather",
+    "title": "Crosswind Gusts",
+    "description": "The wind direction has shifted 180 degrees. You now have a massive tailwind into the heaviest braking zone, causing severe instability.",
+    "driver_radio": "Whoa! The rear is completely loose into Turn 1. Wind is pushing me.",
+    "weight": 60,
+    "conditions": { "min_lap": 5 },
+    "options": [
+      {
+        "text": "Move brake bias forward to stabilize the rear.",
+        "deltas": { "position": 0, "tyre": -5, "reliability": 5, "fuel": 0, "weather_conf": 0, "driver_conf": 10, "score": 20, "lap": 3 },
+        "commentary": "Adjusted brake bias to counter the tailwind. The driver has confidence back."
+      },
+      {
+        "text": "Brake 15 meters earlier to be safe.",
+        "deltas": { "position": 1, "tyre": 5, "reliability": 5, "fuel": 5, "weather_conf": 0, "driver_conf": 0, "score": 10, "lap": 3 },
+        "commentary": "Braking early is safe, but we are losing nearly 3 tenths of a second per lap here."
+      },
+      {
+        "text": "Keep braking at the normal board, trust the downforce.",
+        "deltas": { "position": -1, "tyre": -15, "reliability": -15, "fuel": 0, "weather_conf": 0, "driver_conf": -15, "score": -10, "lap": 2 },
+        "commentary": "Missed the apex completely! Went deep into the run-off area and ruined the tyres getting back on track."
+      }
+    ]
+  },
+  {
+    "id": "RADIO_001",
+    "category": "Driver Radio",
+    "title": "Driver Panic",
+    "description": "Your driver is getting incredibly stressed. They are overdriving the car, missing apexes, and shouting on the radio about minor issues.",
+    "driver_radio": "The engine sounds weird! The steering is pulling! What are you guys doing?!",
+    "weight": 70,
+    "conditions": { "max_driver_conf": 60 },
+    "options": [
+      {
+        "text": "Firm tone: 'Head down. The car is fine. Focus.'",
+        "deltas": { "position": 0, "tyre": 5, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": 25, "score": 20, "lap": 3 },
+        "commentary": "A firm, calm voice from the race engineer snapped the driver back into focus."
+      },
+      {
+        "text": "Apologize and agree to check all data.",
+        "deltas": { "position": 1, "tyre": -5, "reliability": 0, "fuel": 0, "weather_conf": 0, "driver_conf": -5, "score": 0, "lap": 3 },
+        "commentary": "Pandering to the panic only made the driver more paranoid about phantom issues."
+      },
+      {
+        "text": "Give them a target lap time to distract them.",
+        "deltas": { "position": -1, "tyre": -10, "reliability": -5, "fuel": -5, "weather_conf": 0, "driver_conf": 15, "score": 15, "lap": 3 },
+        "commentary": "Gave them a strict delta to hit. The distraction worked and pace improved, though they used up the tyres."
+      }
+    ]
+  }
+]
